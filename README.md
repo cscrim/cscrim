@@ -1,9 +1,9 @@
 # Hi there, I'm Courtney 👋🏻
-I'm a Customer Success & Operations professional with 8+ years of experience in SaaS, looking to blend my expertise into either a Software Engineering or Product Management role. I specialize in building scalable, user-centric applications and driving product strategy through user stories and defining acceptance criteria. 
+I'm a Customer Success & Operations professional with 8+ years of experience in SaaS. I specialize in building scalable programs, processes, and tools that enhance operational efficiency and drive business impact. I enjoy leveraging technology and creative problem-solving to turn ideas into practical solutions.  
 
 ## About Me 👱🏻‍♀️
-- 💻 Second-year Computer Science student at the University of Guelph
-- 🎓 Recent graduate of BrainStation's Software Engineering bootcamp with a 4.0 GPA
+- 💻 Studied Computer Science & Mathematics at the University of Guelph
+- 🎓 Graduate of BrainStation's Software Engineering bootcamp with a 4.0 GPA
 - 📚 Currently learning more about data structures & algorithms
 - 💡 Endlessly curious and driven to solve complex problems 
 - ⭐️ Fun fact - I can solve a Rubiks cube in 90 seconds!
